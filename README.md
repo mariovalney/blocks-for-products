@@ -1,4 +1,8 @@
 # Blocks for Products #
+
+> [!IMPORTANT]
+> Blocks for Products is discontinued and this repository is archived. WooCommerce now supports blocks on product pages through the Single Product template in the Site Editor, so the plugin is no longer needed. See [Customizing product pages](https://woocommerce.com/document/woocommerce-store-editing/customizing-product-pages/#blocks).
+
 **Contributors:** mariovalney, vizir  
 **Donate link:** https://github.com/Vizir/blocks-for-products  
 **Tags:** woocommerce, gutenberg, products, vizir, mariovalney  
