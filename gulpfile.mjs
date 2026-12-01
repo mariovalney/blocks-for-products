@@ -1,12 +1,15 @@
-const gulp = require( 'gulp' );
+import gulp from 'gulp';
 
-const autoprefixer = require( 'gulp-autoprefixer' );
-const cleanCSS     = require( 'gulp-clean-css' );
-const rename       = require( 'gulp-rename' );
-const sass         = require( 'gulp-sass' );
-const sourcemaps   = require( 'gulp-sourcemaps' );
-const uglifyEs     = require( 'gulp-uglify-es' ).default;
-const zip          = require( 'gulp-zip' );
+import autoprefixer from 'gulp-autoprefixer';
+import cleanCSS from 'gulp-clean-css';
+import rename from 'gulp-rename';
+import gulpSass from 'gulp-sass';
+import * as dartSass from 'sass';
+import gulpUglifyEs from 'gulp-uglify-es';
+import zip from 'gulp-zip';
+
+const sass     = gulpSass( dartSass );
+const uglifyEs = gulpUglifyEs.default;
 
 // Directories
 var dir_assets = 'modules/*/assets/';
@@ -21,7 +24,6 @@ function styles() {
     };
 
     return gulp.src( dir_assets + 'scss/*.scss' )
-        .pipe( sourcemaps.init() )
         .pipe( sass().on( 'error', sass.logError ) )
         .pipe( autoprefixer() )
         .pipe( rename( rename_style ) )
@@ -63,12 +65,9 @@ gulp.task( 'watch', watch );
  * Run tasks and generate a ZIP to be published
  */
 var trunk_files = [
-    './**/*',
-    '!./modules/*/assets/scss/*',
-    '!./modules/*/assets/scss',
-    '!node_modules/**/*',
-    '!vendor/**/*',
-    '!*',
+    './modules/**/*',
+    '!./modules/*/assets/scss{,/**}',
+    './build/**/*',
     './index.php',
     './LICENSE.txt',
     './readme.txt',
@@ -76,7 +75,7 @@ var trunk_files = [
 ];
 
 function build() {
-    return gulp.src( trunk_files )
+    return gulp.src( trunk_files, { base: './', encoding: false } )
         .pipe( zip( 'trunk.zip' ) )
         .pipe( gulp.dest( '.' ) );
 }

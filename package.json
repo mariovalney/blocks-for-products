@@ -23,17 +23,22 @@
     "last 2 versions"
   ],
   "devDependencies": {
-    "@wordpress/blocks": "^6.25.2",
-    "@wordpress/components": "^8.5.0",
-    "@wordpress/plugins": "^2.25.0",
-    "@wordpress/scripts": "^6.2.0",
-    "gulp": "^4.0.2",
-    "gulp-autoprefixer": "^6.1.0",
+    "@wordpress/blocks": "^17.2.0",
+    "@wordpress/components": "^45.0.0",
+    "@wordpress/plugins": "^8.2.0",
+    "@wordpress/scripts": "^37.2.0",
+    "gulp": "^5.0.1",
+    "gulp-autoprefixer": "^10.0.0",
     "gulp-clean-css": "^4.3.0",
-    "gulp-rename": "^1.4.0",
-    "gulp-sass": "^4.1.0",
-    "gulp-sourcemaps": "^2.6.5",
-    "gulp-uglify-es": "^1.0.4",
-    "gulp-zip": "^5.1.0"
+    "gulp-rename": "^2.1.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-uglify-es": "^3.0.0",
+    "gulp-zip": "^6.1.0",
+    "sass": "^1.108.2"
+  },
+  "overrides": {
+    "katex": "^0.18.2",
+    "markdownlint-cli": "^0.50.1",
+    "serialize-javascript": "^7.1.4"
   }
 }
