@@ -1,3 +1,7 @@
+// Classic runtime keeps the build off react-jsx-runtime, which WordPress only ships since 6.6.
+/** @jsxRuntime classic */
+/** @jsx createElement */
+import { createElement } from '@wordpress/element';
 import { __ } from '@wordpress/i18n';
 import { registerPlugin } from '@wordpress/plugins';
 import { PluginMoreMenuItem } from '@wordpress/edit-post';
