@@ -255,7 +255,7 @@ if ( ! class_exists( 'Blocks_For_Products' ) ) {
          * @access   private
          */
         public function load_plugin_textdomain() {
-            load_plugin_textdomain( BFP_TEXTDOMAIN, false, basename( dirname( __FILE__ ) ) . '/languages/' );
+            load_plugin_textdomain( BFP_TEXTDOMAIN, false, basename( __DIR__ ) . '/languages/' );
         }
 
         /**

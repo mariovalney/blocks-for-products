@@ -209,8 +209,6 @@ if ( ! class_exists( 'BFP_Module_Woocommerce' ) ) {
 
             return get_post_meta( $post->ID, self::META_KEY_CLASSIC_EDITOR, true ) === '1';
         }
-
     }
 
 }
-

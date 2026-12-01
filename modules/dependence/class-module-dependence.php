@@ -144,6 +144,5 @@ if ( ! class_exists( 'BFP_Module_Dependence' ) ) {
                 '<a href="' . esc_url( $url ) . '">' . __( 'activate the plugin', BFP_TEXTDOMAIN ) . '</a>'
             );
         }
-
     }
 }
